@@ -47,7 +47,7 @@ d. Instead, SAPStartSrv resources for ASCS and ERS will be added to the CIB.
 .RE
 .PP
 The resulting setup will have two statically mounted directories, each backed by
-one NFS share - one per SAP instance (f.e. ASCS00, ERS10). In addition it will
+one NFS share - one per SAP instance (e.g. ASCS00, ERS10). In addition it will
 have the SYS directory on local disk. This is slightly different from the original
 simple-mount layout, where all three directories are provided as part of one single
 SAP system directory (/usr/sap/$SID/), backed by one common NFS share.
@@ -559,7 +559,7 @@ node1:~ # watch -n9 "crm_mon -1r --exclude=summary"
 filesystem table, for statically mounted NFS shares
 .TP
 /usr/sap/$SID/$Instance/
-SAP instance directories, f.e. /usr/sap/EN2/ASCS00/
+SAP instance directories, e.g. /usr/sap/EN2/ASCS00/
 .TP
 /usr/sap/$SID/SYS/
 SAP system central local directory

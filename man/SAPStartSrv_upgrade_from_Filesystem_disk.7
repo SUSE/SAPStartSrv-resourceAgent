@@ -348,7 +348,7 @@ See manual page SAPStartSrv_upgrade_from_Filesystem(7).
 .\"
 .TP
 /usr/sap/$SID/$Instance/
-SAP instance directories, f.e. /usr/sap/EN2/ASCS00/
+SAP instance directories, e.g. /usr/sap/EN2/ASCS00/
 .TP
 /usr/sap/$SID/SYS/
 SAP system central local directory
@@ -371,8 +371,8 @@ multipath configuration, if MPIO is used
 * Downtime for the SAP central services is needed for this procedure.
 .PP
 * OS, Linux cluster and SAP instances are matching requirements for the
-Filesystem resource based setup. No cluster volume manager (f.e. cLVM), cluster
-filesystem (f.e. OCFS2) or distributed lock manager (f.e. DLM) is used.
+Filesystem resource based setup. No cluster volume manager (e.g. cLVM), cluster
+filesystem (e.g. OCFS2) or distributed lock manager (e.g. DLM) is used.
 .PP
 * The whole upgrade procedure is tested carefully and documented in detail before
 being applied on production.
